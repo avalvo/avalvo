@@ -1,4 +1,12 @@
-## Hi there 👋
+# About me 👋
+
+I am a psychology graduate currently pursuing a PhD in social neuroscience at the University of Bern. 🧠
+
+My main focus is on the neural mechanisms driving **pro-environmental behavior** 🌳 with a broader interest also towards pro-social behavior 🤝.
+
+I primarily work with **EEG**, managing the full research workflow from data acquisition and preprocessing to advanced data analysis. 
+
+I have a strong interest in the computational side of my work 💻, with solid expertise in MATLAB and R, which I use to build efficient and reproducible analysis pipelines. I am also highly motivated to continuously expand my skill set by learning new tools and programming languages.
 
 <!--
 **avalvo/avalvo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
